@@ -5,7 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:,">
-<title>__BIZ_NAME__ — Démo WhatsApp</title>
+<title>Simozin Digital — Démo WhatsApp</title>
+<meta name="description" content="Démo d'agent WhatsApp de réservation en 6 langues, préparée par Simozin Digital.">
+<meta property="og:title" content="Simozin Digital — Démo WhatsApp">
+<meta property="og:description" content="Agent WhatsApp de réservation 24h/24 en 6 langues, avec tableau de bord. 2 999 MAD une seule fois, sans abonnement.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -561,7 +564,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       .split('__BIZ_INITIALS__').join(BIZ.initials)
       .split('__BIZ_REF__').join(BIZ.ref);
   }
-  document.title=bizFill(document.title);
+  document.title=BIZ.name+' — Démo WhatsApp';
   (function(){
     var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
     var nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
